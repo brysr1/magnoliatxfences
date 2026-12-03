@@ -58,7 +58,7 @@ description: Fence installation and repair for Magnolia, Pinehurst, the town of 
 <div class="card76-icon" aria-hidden="true">A</div>
 <h3>Acreage &amp; Ranch Fencing</h3>
 <p>Long property lines, no-climb horse fence, field wire, pipe and rail, and wide drive gates for the open land west and north of Magnolia.</p>
-<a class="card76-link" href="/acreage-ranch-fencing/">Learn more &rarr;</a>
+<a class="card76-link" href="/acreage-ranch-fencing/">See acreage and ranch fencing &rarr;</a>
 </div></div>
 </div>
 </section>
