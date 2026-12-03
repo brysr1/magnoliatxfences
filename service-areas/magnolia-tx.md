@@ -107,6 +107,7 @@ permalink: /service-areas/magnolia-tx/
 <div class="cards76">
 <div class="card76"><div class="card76-body"><h3>Pinehurst, TX</h3><p>SH 249 and Woodtrace, just south of Magnolia.</p><a class="card76-link" href="/service-areas/pinehurst-tx/">View area &rarr;</a></div></div>
 <div class="card76"><div class="card76-body"><h3>Montgomery, TX</h3><p>Historic Montgomery and the west side of Lake Conroe.</p><a class="card76-link" href="/service-areas/montgomery-tx/">View area &rarr;</a></div></div>
+<div class="card76"><div class="card76-body"><h3>West Lake Conroe</h3><p>Lake and golf communities on the west side of Lake Conroe.</p><a class="card76-link" href="/service-areas/west-lake-conroe/">View area &rarr;</a></div></div>
 </div>
 <p style="margin-top:14px"><a href="/service-areas/">&larr; All service areas</a></p>
 </section>

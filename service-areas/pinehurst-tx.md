@@ -9,7 +9,7 @@ permalink: /service-areas/pinehurst-tx/
 <div class="hero76-inner">
 <span class="eyebrow76">Service Areas</span>
 <h1>Fence Company in Pinehurst, TX</h1>
-<p>Privacy, pet, and ornamental fencing for Pinehurst's master-planned neighborhoods and older lots along SH 249.</p>
+<p>Privacy, pet, and ornamental fencing for Pinehurst&rsquo;s planned neighborhoods and older lots along SH 249 and FM 1774.</p>
 </div>
 </section>
 
@@ -18,8 +18,8 @@ permalink: /service-areas/pinehurst-tx/
 <section class="section76">
 <div class="prose76">
 <h2>About Pinehurst</h2>
-<p>Pinehurst is an unincorporated community where SH 249, FM 149, and FM 1774 meet, about 17 miles southwest of Conroe and 4.5 miles north of the Harris County line. It has no city government; county government handles local matters. The area was known as Prairie Home and Hunter's Retreat before taking the name Pinehurst in 1904, and it counted 5,195 residents in the 2020 census.</p>
-<p>Much of Pinehurst's growth has come through master-planned development such as Woodtrace, near SH 249 and the Grand Parkway, alongside older neighborhoods and larger lots nearby. Pinehurst is split between Magnolia ISD and Tomball ISD.</p>
+<p>Pinehurst is the unincorporated community at the junction of FM 149 and FM 1774, the spot where SH 249 used to begin. In 2015 TxDOT extended SH 249 northwest from that junction toward SH 105 near Stoneham, and in 2020 it renamed the old SH 249 lanes near Pinehurst as FM 1774, running southeast to Woodtrace Boulevard. If your address still says "Tomball Parkway" or "SH 249," that history is why.</p>
+<p>Pinehurst has no city government, so there's no city fence permit or city fence code here. What shapes a fence job is your deed restrictions or HOA, the county's floodplain rules if your lot is in a mapped flood zone, and the utilities buried along your lot lines.</p>
 </div>
 </section>
 
@@ -35,6 +35,7 @@ permalink: /service-areas/pinehurst-tx/
 <li><a href="/neighborhoods/audubon/">Audubon</a></li>
 <li><a href="/neighborhoods/mostyn-manor/">Mostyn Manor</a></li>
 </ul>
+<p style="margin-top:14px">Closest to Pinehurst are <a href="/neighborhoods/high-meadow-ranch/">High Meadow Ranch</a>, on FM 1774 just north of where SH 249 becomes FM 1774, and <a href="/neighborhoods/magnolia-ridge/">Magnolia Ridge</a>, off FM 1488 just west of SH 249. Heading north toward the lake, see our <a href="/service-areas/montgomery-tx/">Montgomery service area</a>.</p>
 <p style="margin-top:14px">Don't see your neighborhood? We probably still cover it. Call <a href="tel:+12812921897">(281) 292-1897</a> and we'll confirm.</p>
 </div>
 </section>
@@ -42,14 +43,16 @@ permalink: /service-areas/pinehurst-tx/
 <section class="section76">
 <div class="split76">
 <div>
-<h2>HOA neighborhoods and older lots</h2>
-<p>Master-planned communities like Woodtrace have HOA guidelines on fence height, style, and color, so plan on approval before you build. Older lots nearby often have lighter deed restrictions but may still have rules, so it's worth checking.</p>
-<p>The ground here is a lot like the rest of upland Montgomery County: sandy on top with clay below. We set gate and corner posts deeper and wider, and plan for spots that hold water after a heavy rain.</p>
+<h2>Woodtrace and other HOA neighborhoods</h2>
+<p>Woodtrace is a master-planned neighborhood in Pinehurst. Its developer, Friendswood Development, puts it on Highway 249 just north of the Grand Parkway, built around the 23-acre, spring-fed Lake Woodtrace and planned for about 850 homes at completion. When the community broke ground in 2014 it was described as a gated, 488-acre development. Home lots run from 55 to 85 feet wide.</p>
+<p>On a 55-foot lot, a standard backyard fence is mostly shared lines with neighbors on three sides, so the fence style, height, and stain color are usually set by the HOA rather than chosen lot by lot. Plan on HOA approval before you build or replace. We prepare the drawing and material details for your application. On lots that back up to the lake, ponds, or open space, ask your HOA whether a view fence is required on that side.</p>
+<p>Older subdivisions and acreage around Pinehurst have their own recorded deed restrictions, which vary by section. We read yours before we quote.</p>
 </div>
 <div>
-<h2>Permits</h2>
-<p>Pinehurst is unincorporated, so there's no city fence permit. In unincorporated Montgomery County, a typical residential fence usually doesn't need a county building permit, but HOA approval may be required. We confirm what applies to your address before we quote.</p>
-<p>We request Texas 811 utility locates before any digging.</p>
+<h2>Permits and county rules</h2>
+<p>Outside city limits, Montgomery County generally doesn't issue a permit for an ordinary backyard fence. The exception is a lot in the mapped floodplain: the county's development regulations (Section 5) say all development in the floodplain must meet the county's floodplain rules and get permitting from its Floodplain Administration Department. See our <a href="/faq/fence-permits-magnolia-montgomery/">permit guide</a> and the <a href="/faq/flood-zone-easement-fencing/">flood zone FAQ</a>.</p>
+<p>New construction is reaching older Pinehurst lots, too. Under Section 3(C)(18) of the same regulations, a new single-family development that shares a property line with existing homes must build a privacy fence at least six feet tall along that line, without blocking drainage from neighboring land. If a new section is being platted behind you, ask the county or the developer whether that fence is planned before you pay for one.</p>
+<p>We request <a href="/faq/texas-811/">Texas 811</a> utility locates before any digging.</p>
 </div>
 </div>
 </section>
@@ -58,9 +61,9 @@ permalink: /service-areas/pinehurst-tx/
 <div class="inner76">
 <h2>Most requested in Pinehurst</h2>
 <div class="cards76 cards76-3">
-<div class="card76"><div class="card76-body"><h3>Cedar privacy</h3><p>The most common backyard fence in Pinehurst neighborhoods, stained to match HOA colors.</p><a class="card76-link" href="/fence-styles/privacy/">Learn more &rarr;</a></div></div>
+<div class="card76"><div class="card76-body"><h3>Cedar privacy</h3><p>Backyard <a href="/materials/wood-cedar/">cedar</a> privacy fences, stained to your HOA&rsquo;s approved color.</p><a class="card76-link" href="/fence-styles/privacy/">Learn more &rarr;</a></div></div>
 <div class="card76"><div class="card76-body"><h3>Pet fences</h3><p>Tight spacing, dig barriers, and self-latching gates for dogs.</p><a class="card76-link" href="/fence-styles/pet/">Learn more &rarr;</a></div></div>
-<div class="card76"><div class="card76-body"><h3>Ornamental &amp; pool</h3><p>Aluminum and steel fencing for pools and front yards.</p><a class="card76-link" href="/fence-styles/ornamental/">Learn more &rarr;</a></div></div>
+<div class="card76"><div class="card76-body"><h3>Ornamental &amp; pool</h3><p>Powder-coated <a href="/materials/ornamental-steel-aluminum/">steel</a> for pools, front yards, and lake-facing lot lines. Aluminum is available on request.</p><a class="card76-link" href="/fence-styles/ornamental/">Learn more &rarr;</a></div></div>
 </div>
 </div>
 </section>
@@ -68,15 +71,15 @@ permalink: /service-areas/pinehurst-tx/
 <section class="section76 local-faq76">
 <h2>Pinehurst fence questions</h2>
 <div class="faq76">
-<details><summary>Do I need a permit for a fence in Pinehurst?</summary><div class="answer76"><p>Pinehurst is unincorporated, so there's no city permit. A typical residential fence in unincorporated Montgomery County usually doesn't need a county permit, but your HOA may need to approve it. We confirm what applies to your address.</p></div></details>
-<details><summary>Do you work in Woodtrace?</summary><div class="answer76"><p>Yes. We build and repair fences in Woodtrace and the other neighborhoods along SH 249, built to HOA guidelines.</p></div></details>
+<details><summary>Do I need a permit for a fence in Pinehurst?</summary><div class="answer76"><p>Pinehurst is unincorporated, so there's no city permit. Montgomery County generally doesn't permit an ordinary backyard fence, but a lot in the mapped floodplain may need a county floodplain permit, and your HOA may need to approve it. We confirm what applies to your address.</p></div></details>
+<details><summary>Do you work in Woodtrace?</summary><div class="answer76"><p>Yes. We build and repair fences in Woodtrace and the other neighborhoods along SH 249 and FM 1774. Woodtrace has a homeowners association, so plan on its approval before work starts; we prepare the drawing and material details for your application.</p></div></details>
 <details><summary>How far are you from Pinehurst?</summary><div class="answer76"><p>Our office is at 41040 Community Rd in Magnolia, just up the road. Call (281) 292-1897 to confirm your address or book a free estimate.</p></div></details>
 </div>
 <p style="margin-top:14px"><a href="/faq/">More fence questions &rarr;</a></p>
 </section>
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a permit for a fence in Pinehurst?", "acceptedAnswer": {"@type": "Answer", "text": "Pinehurst is unincorporated, so there's no city permit. A typical residential fence in unincorporated Montgomery County usually doesn't need a county permit, but your HOA may need to approve it. We confirm what applies to your address."}}, {"@type": "Question", "name": "Do you work in Woodtrace?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We build and repair fences in Woodtrace and the other neighborhoods along SH 249, built to HOA guidelines."}}, {"@type": "Question", "name": "How far are you from Pinehurst?", "acceptedAnswer": {"@type": "Answer", "text": "Our office is at 41040 Community Rd in Magnolia, just up the road. Call (281) 292-1897 to confirm your address or book a free estimate."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need a permit for a fence in Pinehurst?", "acceptedAnswer": {"@type": "Answer", "text": "Pinehurst is unincorporated, so there's no city permit. Montgomery County generally doesn't permit an ordinary backyard fence, but a lot in the mapped floodplain may need a county floodplain permit, and your HOA may need to approve it. We confirm what applies to your address."}}, {"@type": "Question", "name": "Do you work in Woodtrace?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We build and repair fences in Woodtrace and the other neighborhoods along SH 249 and FM 1774. Woodtrace has a homeowners association, so plan on its approval before work starts; we prepare the drawing and material details for your application."}}, {"@type": "Question", "name": "How far are you from Pinehurst?", "acceptedAnswer": {"@type": "Answer", "text": "Our office is at 41040 Community Rd in Magnolia, just up the road. Call (281) 292-1897 to confirm your address or book a free estimate."}}]}
 </script>
 
 <section class="section76-alt full-bleed76">

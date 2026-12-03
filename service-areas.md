@@ -15,6 +15,7 @@ permalink: /service-areas/
 <li><a href="/service-areas/magnolia-tx/">Magnolia, TX</a></li>
 <li><a href="/service-areas/pinehurst-tx/">Pinehurst, TX</a></li>
 <li><a href="/service-areas/montgomery-tx/">Montgomery, TX &amp; Lake Conroe</a></li>
+<li><a href="/service-areas/west-lake-conroe/">West Lake Conroe</a></li>
 </ul>
 </div>
 
