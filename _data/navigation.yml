@@ -78,6 +78,7 @@ main:
           - { title: "Magnolia, TX", url: /service-areas/magnolia-tx/ }
           - { title: "Pinehurst, TX", url: /service-areas/pinehurst-tx/ }
           - { title: "Montgomery, TX", url: /service-areas/montgomery-tx/ }
+          - { title: "West Lake Conroe", url: /service-areas/west-lake-conroe/ }
       - title: Magnolia HOA Communities
         items:
           - { title: Audubon, url: /neighborhoods/audubon/ }
