@@ -66,7 +66,7 @@ permalink: /fence-styles/ornamental/
 <h2>Local rules</h2>
 <ul class="checklist76">
 <li><strong>City of Magnolia.</strong> Inside city limits, a fence needs a city permit: $65 plus a $50 administrative fee on the November 2024 schedule.</li>
-<li><strong>City of Montgomery.</strong> Fences are on the city's list of projects that need a permit.</li>
+<li><strong>City of Montgomery.</strong> The city's <a href="https://www.montgomerytexas.gov/DocumentCenter/View/3441/Fence-Application" rel="noopener">fence permit application</a> is for fences over 7 feet. Those need a site plan and drawings sealed by a structural engineer or architect.</li>
 <li><strong>Unincorporated Montgomery County.</strong> A typical residential fence usually doesn't need a county permit, but HOA or POA approval may still apply.</li>
 <li><strong>Lake and golf communities.</strong> Architectural committees in Bentwater, Walden, April Sound, and Grand Harbor review fence and pool barrier plans.</li>
 <li><strong>Lake Conroe.</strong> On west-shore lots, the back of the lot can run into land the San Jacinto River Authority controls. We keep the fence off it.</li>
