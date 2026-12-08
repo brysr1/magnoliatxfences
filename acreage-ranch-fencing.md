@@ -81,7 +81,7 @@ permalink: /acreage-ranch-fencing/
 <li><strong><a href="/neighborhoods/high-meadow-estates/">High Meadow Estates</a>.</strong> The POA has recorded fence amendments on location, size, and materials, and fences go through architectural review before work starts.</li>
 </ul>
 <div class="prose76">
-<p>On a tract with no POA, the deed may still carry restrictions, so we check before we draw anything. Outside city limits a typical fence usually needs no county building permit; inside the City of Montgomery, fences are on the city's permit list. Our <a href="/faq/fence-permits-magnolia-montgomery/">permit guide</a> sorts out which applies to your address.</p>
+<p>On a tract with no POA, the deed may still carry restrictions, so we check before we draw anything. Outside city limits a typical fence usually needs no county building permit; inside the City of Montgomery, the city's <a href="https://www.montgomerytexas.gov/DocumentCenter/View/3441/Fence-Application" rel="noopener">fence permit</a> is for fences over 7 feet. Our <a href="/faq/fence-permits-magnolia-montgomery/">permit guide</a> sorts out which applies to your address.</p>
 <p>One more case: if a new subdivision is platted next to existing homes, Montgomery County's <a href="https://cms1files.revize.com/montgomerycountytx/Development%20Regulations%20-%20Adopted%203-4-2025.pdf" rel="noopener">development regulations</a> (Section 3(C)(18)) require the developer to build a privacy fence at least six feet tall along the shared line. Ask before paying for one yourself.</p>
 </div>
 </section>

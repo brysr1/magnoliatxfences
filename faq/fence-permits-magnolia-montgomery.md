@@ -24,11 +24,11 @@ faqs:
   - q: "My subdivision is in Magnolia's ETJ. Is that the same as being in the city?"
     a: "No. An extraterritorial jurisdiction is the area just outside city limits, and Audubon, for example, sits in Magnolia's ETJ rather than inside the city. We check whether the city's fence permit reaches your specific lot before we quote, rather than assuming either way."
   - q: "Can I start the fence while the permit is pending?"
-    a: "Not inside the City of Montgomery. The city's FAQ says work can't begin until it has issued the required permits, and starting early can bring penalties, a stop-work order, or extra fees. We schedule the install after the permit and any HOA approval are in hand."
+    a: "Not when your fence needs a City of Montgomery permit, which its application limits to fences over 7 feet. The city's FAQ says work can't begin until it has issued the required permits, and starting early can bring penalties, a stop-work order, or extra fees. We schedule the install after the permit and any HOA approval are in hand."
 ---
 {% include article-top.html %}
 <div class="callout76">
-<p><strong>Short answer:</strong> Inside the City of Magnolia, yes, and inside the City of Montgomery, yes; fences are on that city's permit list. Outside city limits, including all of Pinehurst, the county generally doesn't permit an ordinary backyard fence, though a lot in a mapped floodplain is an exception. HOA approval is a separate question either way.</p>
+<p><strong>Short answer:</strong> Inside the City of Magnolia, yes, and inside the City of Montgomery, only for fences over 7 feet, per the city's fence application. Outside city limits, including all of Pinehurst, the county generally doesn't permit an ordinary backyard fence, though a lot in a mapped floodplain is an exception. HOA approval is a separate question either way.</p>
 </div>
 <h2>Start with who governs the lot</h2>
 <p>The area we serve is a patchwork. Magnolia and Montgomery are small cities surrounded by unincorporated county. Pinehurst is a community with no city government. Some west Lake Conroe neighborhoods fall under the City of Conroe, and others sit in a city's extraterritorial jurisdiction without being inside it. We check the jurisdiction for every address before we quote. Here's what we know about each:</p>
@@ -38,12 +38,12 @@ faqs:
 </thead>
 <tbody>
 <tr><td>City of Magnolia</td><td>Fence permit required. Fees per the city's November 2024 schedule: $65 for the permit, $50 administrative. Expect to list the fence's length in feet, its height, and the material.</td><td>Planning &amp; Permits, (281) 356-2266 ext. 7</td></tr>
-<tr><td>City of Montgomery</td><td>"Fence" is on the city's <a href="https://www.montgomerytexas.gov/204/Building-Permitting" rel="noopener">list of required permits</a>. Card payments carry a 5% processing fee, per the city's <a href="https://www.montgomerytexas.gov/FAQ.aspx" rel="noopener">permit FAQ</a>.</td><td>Building &amp; Permitting, 101 Old Plantersville Rd, 936-597-6434</td></tr>
+<tr><td>City of Montgomery</td><td>"Fence" is on the city's <a href="https://www.montgomerytexas.gov/204/Building-Permitting" rel="noopener">list of permits</a>, and its <a href="https://www.montgomerytexas.gov/DocumentCenter/View/3441/Fence-Application" rel="noopener">fence application</a> is for fences over 7 feet. It asks for a site plan, drawings sealed by a structural engineer or architect, and wind design criteria, with evaluation and final inspections, and lists $500 in fees. Card payments carry a 5% processing fee, per the city's <a href="https://www.montgomerytexas.gov/FAQ.aspx" rel="noopener">permit FAQ</a>.</td><td>Building &amp; Permitting, 101 Old Plantersville Rd, 936-597-6434</td></tr>
 <tr><td>City of Conroe (for example, <a href="/neighborhoods/april-sound/">April Sound</a>, annexed effective January 1, 2015)</td><td>Conroe's own fence rules apply. In 2015 the city council limited front-yard fences to four feet and see-through, <a href="https://abc13.com/conroe-fence-ordinance-fences/902639/" rel="noopener">ABC13 reported</a>, so we check the current code before planning anything forward of the house.</td><td>City of Conroe building permits</td></tr>
 <tr><td>Unincorporated county, Pinehurst, most acreage</td><td>No county building permit for a typical fence. Inside the mapped 100-year floodplain, a county floodplain development permit may apply.</td><td>Montgomery County Floodplain Administration</td></tr>
 </tbody>
 </table>
-<p>We don't publish a height limit for Magnolia or Montgomery here. The numbers live in each city's code, codes get amended, and a corner lot or front-yard rule can change the answer. We confirm the limit for your lot.</p>
+<p>Beyond Montgomery's 7-foot permit threshold, we don't publish a height limit for Magnolia or Montgomery here. The numbers live in each city's code, codes get amended, and a corner lot or front-yard rule can change the answer. We confirm the limit for your lot.</p>
 <h2>Lots near the lines</h2>
 <p>A few situations catch people off guard around here:</p>
 <ul>
