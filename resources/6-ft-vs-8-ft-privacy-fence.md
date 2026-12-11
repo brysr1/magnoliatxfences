@@ -42,7 +42,7 @@ faqs:
 <p>What it won't do is block a second-story window. If the house behind you is two stories, the upstairs can see over either height. Trees or a pergola near the patio do more there than another two feet of fence.</p>
 
 <h2>Cost</h2>
-<p>An 8-foot fence costs more per foot than a 6-foot fence in the same material and style. The boards are longer, the posts are longer and often heavier, a taller fence usually gets an extra rail so the boards stay flat, and the footings are bigger. Height is one of the things that moves the number on any quote we write, along with footage, gates, and the ground. If budget is tight, running 8 feet only on the one side that needs it and 6 feet everywhere else is often the best value.</p>
+<p>An 8-foot fence costs more per foot than a 6-foot fence in the same material and style. The boards are longer, the posts are longer and often heavier, and the footings are bigger. Height is one of the things that moves the number on any quote we write, along with footage, gates, and the ground. If budget is tight, running 8 feet only on the one side that needs it and 6 feet everywhere else is often the best value.</p>
 
 <h2>Wind and posts in sandy ground</h2>
 <p>This is where the two heights differ the most, and where a lot of 8-foot fences go wrong. A solid 8-foot fence has a third more surface facing the wind, and because that push is centered higher up, the bending force at the ground line goes up by roughly three-quarters. All of it ends up at the bottom of the post.</p>
